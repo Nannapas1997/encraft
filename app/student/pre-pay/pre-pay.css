@@ -1,0 +1,17 @@
+.radio-container {
+    display: flex;
+    align-items: center;
+    padding-left: 2rem;
+}
+
+.radio-container input[type="radio"] {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    margin: 0;
+}
+
+.radio-container label {
+    margin-left: 12px;
+    cursor: pointer;
+}
